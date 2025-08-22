@@ -1,0 +1,23 @@
+{
+  "name": "basic-game",
+  "version": "1.0.0",
+  "description": "Juego Piedra, Papel, Tijera, Lagarto, Spock con TypeScript",
+  "main": "public/js/main.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "serve": "live-server public/html --mount=/css:..\\..\\public\\css --mount=/js:..\\..\\public\\js --port=3000",
+    "start": "npm run dev & npm run serve"
+  },
+  "keywords": [
+    "game",
+    "typescript",
+    "piedra-papel-tijera"
+  ],
+  "author": "Tu Nombre",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "typescript": "^5.0.0"
+  }
+}

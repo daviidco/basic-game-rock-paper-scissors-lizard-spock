@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                /* Compatible con la mayoría de navegadores */
+    "module": "ESNext",                  /* Usa módulos nativos si luego creces el proyecto */
+    "lib": ["DOM", "ESNext"],  
+    "outDir": "./public/js",
+    "rootDir": "./src",
+    "strict": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules"]
+}

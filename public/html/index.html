@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra Papel Tijera Lagarto Spock</title>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="screen-border">
+            <div class="screen">
+                <!-- Header -->
+                <header class="game-header">
+                    <h1 class="game-title blink">PIEDRA PAPEL TIJERA</h1>
+                    <h2 class="game-subtitle">LAGARTO SPOCK</h2>
+                </header>
+
+                <!-- Score Display -->
+                <div class="score-display">
+                    <div class="score-section">
+                        <span class="score-label">JUGADOR</span>
+                        <span class="score-value" id="playerScore">00</span>
+                    </div>
+                    <div class="vs-separator">VS</div>
+                    <div class="score-section">
+                        <span class="score-label">CPU</span>
+                        <span class="score-value" id="cpuScore">00</span>
+                    </div>
+                </div>
+
+                <!-- Game Area -->
+                <div class="game-area">
+                    <div class="player-side">
+                        <div class="choice-display">
+                            <div class="choice-icon" id="playerChoice">?</div>
+                            <span class="choice-label">JUGADOR</span>
+                        </div>
+                    </div>
+
+                    <div class="battle-area">
+                        <div class="message-display" id="gameMessage">¡PRESIONA UN BOTÓN!</div>
+                    </div>
+
+                    <div class="cpu-side">
+                        <div class="choice-display">
+                            <div class="choice-icon" id="cpuChoice">?</div>
+                            <span class="choice-label">CPU</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="controls">
+                    <div class="control-row">
+                        <button class="game-button" data-choice="piedra">
+                            <span class="button-icon">🪨</span>
+                            <span class="button-text">PIEDRA</span>
+                        </button>
+                        <button class="game-button" data-choice="papel">
+                            <span class="button-icon">📄</span>
+                            <span class="button-text">PAPEL</span>
+                        </button>
+                        <button class="game-button" data-choice="tijera">
+                            <span class="button-icon">✂️</span>
+                            <span class="button-text">TIJERA</span>
+                        </button>
+                    </div>
+                    <div class="control-row">
+                        <button class="game-button" data-choice="lagarto">
+                            <span class="button-icon">🦎</span>
+                            <span class="button-text">LAGARTO</span>
+                        </button>
+                        <button class="game-button" data-choice="spock">
+                            <span class="button-icon">🖖</span>
+                            <span class="button-text">SPOCK</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Rules Display -->
+                <div class="rules-section" id="rulesSection">
+                    <h3 class="rules-title">REGLAS DEL JUEGO</h3>
+                    <div class="rules-content">
+                        <div class="rule-line">TIJERA corta PAPEL</div>
+                        <div class="rule-line">PAPEL tapa PIEDRA</div>
+                        <div class="rule-line">PIEDRA aplasta LAGARTO</div>
+                        <div class="rule-line">LAGARTO envenena SPOCK</div>
+                        <div class="rule-line">SPOCK rompe TIJERA</div>
+                        <div class="rule-line">TIJERA decapita LAGARTO</div>
+                        <div class="rule-line">LAGARTO come PAPEL</div>
+                        <div class="rule-line">PAPEL desautoriza SPOCK</div>
+                        <div class="rule-line">SPOCK vaporiza PIEDRA</div>
+                        <div class="rule-line">PIEDRA rompe TIJERA</div>
+                    </div>
+                </div>
+
+                <!-- Reset Button -->
+                <div class="reset-area">
+                    <button class="reset-button" id="resetGame">RESET GAME</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Power LED -->
+        <div class="power-led blink-slow"></div>
+    </div>
+
+    
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
