@@ -4,6 +4,9 @@ Un juego clásico con estilo retro de **Piedra, Papel, Tijera, Lagarto, Spock** 
 
 ![Game Preview](https://img.shields.io/badge/Game-Ready%20to%20Play-brightgreen) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
+<div align="center">
+  <img width="532" height="738" alt="image" src="https://github.com/user-attachments/assets/1fda7473-5add-4744-b3f6-eb2bb84e06dd" />
+</div>
 ## 🕹️ Cómo Jugar
 
 ### Opciones Disponibles:
